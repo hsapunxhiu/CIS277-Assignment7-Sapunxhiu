@@ -3,7 +3,7 @@
 ## Initial Plan and Prediction
 - **Algorithm:** For the algorithm I plan to use merge sort with a single reusable scratch buffer of size `n`.
 - **Comparison rule:** The `location` will be compared first in ascending, case-sensitive order. If two locations are equal, the numeric `id` will be compared in ascending (smallest first). On a full tie, the left record will be taken first.
-- **Predicted ID order for the sample input:** `11` (Cafeteria), `24` (Computer Lab), `10` (Library), `31` (Library), `17` (Tutoring). This matches the expected output.
+- **Predicted ID order for the sample input:** `11` (Cafeteria), `24` (Computer Lab), `10` (Library), `31` (Library), `17` (Tutoring).
 
 ## Build and Run Commands
 g++ -std=c++23 -Wall -Wextra -pedantic main.cpp CampusSort.cpp -o directory_demo
