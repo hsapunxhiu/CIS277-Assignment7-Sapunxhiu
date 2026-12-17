@@ -6,13 +6,16 @@
 - **Predicted ID order for the sample input:** `11` (Cafeteria), `24` (Computer Lab), `10` (Library), `31` (Library), `17` (Tutoring).
 
 ## Build and Run Commands
+```text
 g++ -std=c++23 -Wall -Wextra -pedantic main.cpp CampusSort.cpp -o directory_demo
 ./directory_demo
 g++ -std=c++23 -Wall -Wextra -pedantic -I. tests/student_tests.cpp CampusSort.cpp -o student_tests
 ./student_tests
 python3 validate.py
+```
 
-## Tests
+## Test Results
+```text
 ./student_tests
 [PASS] Five-record example
 [PASS] Empty vector
@@ -30,6 +33,7 @@ PASS  same location, numeric IDs
 PASS  case, prefixes, and an empty location
 PASS  already sorted
 PASS  reverse sorted
+```
 
 ## Analysis Questions
 1. Trace one step. For merge sort, show two sorted runs from your example, each choice between their front records, and the merged run. Explain why your pictured step preserves the algorithm’s ordering rule.
