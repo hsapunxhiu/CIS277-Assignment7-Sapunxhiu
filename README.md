@@ -55,4 +55,4 @@ Answer: The worst case number of record comparisons is O(nlogn). The recursion i
 Answer: A hash table lookup by room ID is ideal at a front desk because the staff member usually has a specific room number and needs immediate access to its location, a O(1) average-case. However, hash functions scatter keys across buckets to minimize collisions, so iterating through buckets prints records in an arbitrary order that appears random to a visitor trying to browse locations. Sorting a snapshot into alphabetical order gives visitors a digestible directory that is easier to navigate.
 
 ## Analysis Questions
-Gemini was used to generate initial code structure that was verified with student_tests and validate.py.
+Gemini was used to check my initial code for CampusSort.cpp, including assistance with copying merged arrays back into the caller's vector. Gemini also built the initial code structure for main.cpp and student_tests and clarified the need for the helpful function recordsEqual to compare test outputs with expected. I reviewed all the code, and the program was verified with student_tests and validate.py.
